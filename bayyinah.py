@@ -72,7 +72,11 @@ def serve(args, path):
     host = "127.0.0.1"
     with socket.socket() as listener:
         try:
+            if os.name == "posix":
+                # Allow immediate restart while old connections are in TIME_WAIT.
+                listener.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
             listener.bind((host, args.port))
+            listener.listen()
         except OSError as exc:
             raise ValueError(f"Port {args.port} is unavailable. Close the other instance or use --port 8002.") from exc
         initialize(path)
