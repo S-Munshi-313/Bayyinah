@@ -1,0 +1,7 @@
+{
+  "NS": {"Status": 0, "Question": [{"name": "dns-demo.test.", "type": 2}], "Answer": [{"name": "dns-demo.test.", "type": 2, "TTL": 300, "data": "ns1.example.test."}]},
+  "A": {"Status": 0, "Question": [{"name": "dns-demo.test.", "type": 1}], "Answer": [{"name": "dns-demo.test.", "type": 1, "TTL": 300, "data": "192.0.2.10"}]},
+  "AAAA": {"Status": 0, "Question": [{"name": "dns-demo.test.", "type": 28}], "Answer": [{"name": "dns-demo.test.", "type": 28, "TTL": 300, "data": "2001:db8::10"}]},
+  "MX": {"Status": 0, "Question": [{"name": "dns-demo.test.", "type": 15}], "Answer": [{"name": "dns-demo.test.", "type": 15, "TTL": 300, "data": "10 mail.example.test."}]},
+  "CNAME": {"Status": 0, "Question": [{"name": "dns-demo.test.", "type": 5}]}
+}

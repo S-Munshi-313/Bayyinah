@@ -1,0 +1,8 @@
+{
+  "source": "Fictional controlled assessment",
+  "observed_at": "2026-12-10T08:00:00Z",
+  "records": [
+    {"host": "network-demo.test", "port": 443, "protocol": "tcp", "state": "open", "service": "https"},
+    {"host": "network-demo.test", "port": 53, "protocol": "udp", "state": "filtered"}
+  ]
+}

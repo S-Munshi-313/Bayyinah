@@ -1,0 +1,9 @@
+[
+  {
+    "id": "synthetic-1",
+    "dns_names": ["tls-demo.test", "www.tls-demo.test", "outside.test"],
+    "issuer": {"friendly_name": "Fictional CA"},
+    "not_before": "2026-01-01T00:00:00Z",
+    "not_after": "2030-01-01T00:00:00Z"
+  }
+]

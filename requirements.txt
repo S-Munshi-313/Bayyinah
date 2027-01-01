@@ -1,0 +1,2 @@
+# Pinned application and test dependencies for Python 3.12.
+-r backend/requirements.txt

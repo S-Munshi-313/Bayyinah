@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <!-- Original double-outline stars with interrupted underpasses. Neighbor copies continue the weave across tile boundaries. -->
+  <defs><path id="star-ribbon" d="M60.000,0.000L50.000,10.000L42.426,17.574L42.426,42.426L17.574,42.426L10.000,50.000 M0.000,60.000L-10.000,50.000L-17.574,42.426L-42.426,42.426L-42.426,17.574L-50.000,10.000 M-60.000,0.000L-50.000,-10.000L-42.426,-17.574L-42.426,-42.426L-17.574,-42.426L-10.000,-50.000 M0.000,-60.000L10.000,-50.000L17.574,-42.426L42.426,-42.426L42.426,-17.574L50.000,-10.000 M40.000,0.000L28.284,11.716L28.284,28.284L11.716,28.284L0.000,40.000L-11.716,28.284L-28.284,28.284L-28.284,11.716L-40.000,0.000L-28.284,-11.716L-28.284,-28.284L-11.716,-28.284L0.000,-40.000L11.716,-28.284L28.284,-28.284L28.284,-11.716L40.000,0.000" fill="none" stroke="#A8B9D4" stroke-width="1.6" stroke-linejoin="round"/></defs>
+  <use href="#star-ribbon" x="50" y="-50"/>
+  <use href="#star-ribbon" x="-50" y="50"/>
+  <use href="#star-ribbon" x="50" y="50"/>
+  <use href="#star-ribbon" x="150" y="50"/>
+  <use href="#star-ribbon" x="50" y="150"/>
+</svg>

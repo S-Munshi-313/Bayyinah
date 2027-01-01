@@ -1,0 +1,13 @@
+{
+  "domain": "registration-demo.test",
+  "source": "Synthetic WHOIS A",
+  "observed_at": "2026-12-08T09:00:00Z",
+  "registrar_name": "Example Registrar",
+  "registrar_iana_id": "123",
+  "registered_at": "2020-01-01T00:00:00Z",
+  "last_changed_at": "2026-01-01T00:00:00Z",
+  "registry_expires_at": "2030-01-01T00:00:00Z",
+  "status": ["active", "client transfer prohibited"],
+  "nameservers": ["ns1.example.test", "ns2.example.test"],
+  "dnssec_delegation_signed": false
+}

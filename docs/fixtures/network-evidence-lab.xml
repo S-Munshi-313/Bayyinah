@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<nmaprun scanner="nmap" start="1796889600">
+  <host>
+    <address addr="192.0.2.8" addrtype="ipv4"/>
+    <hostnames><hostname name="network-demo.test" type="user"/></hostnames>
+    <ports>
+      <port protocol="tcp" portid="443">
+        <state state="open"/>
+        <service name="https" product="Fictional Lab Server" version="1.2.3"/>
+      </port>
+      <port protocol="udp" portid="53"><state state="open|filtered"/><service name="domain"/></port>
+    </ports>
+  </host>
+</nmaprun>
