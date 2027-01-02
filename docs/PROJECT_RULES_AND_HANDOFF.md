@@ -6,9 +6,9 @@ Use the nested Investigation Desk and offline training instructions in USER_GUID
 
 ## Current handoff
 
-Start with the Investigation Desk in README.md and docs/USER_GUIDE.md. The historical domain plan below is secondary. Keep the application local pending owner review.
+Start with the Investigation Desk in README.md and docs/USER_GUIDE.md. The historical domain plan below is secondary. Run Bayyinah locally on a single computer.
 
-## Current implementation status
+## Earlier domain implementation milestones
 
 Milestone 1.2 adds opt-in, operator-selected NVD advisory evidence with source and run provenance. It was verified offline with 153 passing backend tests. Milestone 1.1 established the investigation foundation. The offline workflow records self-attested scope, preserves bundled evidence and derives a finding with traceable support. Fixture ingestion is disabled by default and the investigation API requires direct local access. See the architecture, development log and roadmap for the current design, verification and next approval gate.
 
@@ -163,38 +163,9 @@ After each completed milestone:
 
 ## 6. CURRENT TECHNICAL BASELINE
 
-### Development environment
+### Local setup
 
-- Operating system: Windows.
-- Editor: VS Code.
-- Terminal: PowerShell.
-- Python: 3.12.5.
-- Virtual environment: .venv.
-- Backend: FastAPI.
-- ORM: SQLAlchemy.
-- Database: SQLite.
-- Migrations: Alembic.
-- HTTP client: HTTPX.
-- Testing: pytest.
-- Planned frontend: React, TypeScript, Vite and Tailwind CSS.
-
-### Project location
-
-<local checkout>/Bayyinah
-
-### Backend startup command
-
-From the project root:
-
-python -m uvicorn app.main:app --app-dir backend --host 127.0.0.1 --no-proxy-headers
-
-Swagger:
-
-http://127.0.0.1:8000/docs
-
-Run tests from the project root:
-
-pytest -v
+Follow [Installation](INSTALLATION.md) for Windows or Linux. The Python 3.12 launcher serves the packaged frontend and initializes SQLite. With the virtual environment active, run `python -m pytest -q backend/tests` from the project root.
 
 ### Existing backend capabilities
 
@@ -293,8 +264,8 @@ When I provide this document:
 8. Ask only one essential question if something genuinely blocks progress.
 
 **First response expected:** Acknowledge the project context, summarise the verified current state, and tell me the exact next development step. Do not restart planning from zero.
-## December 2026 release scope
+## Earlier domain research scope
 
 Normal investigations use authorized automatic collection and process available evidence without file upload forms. When a source is unavailable, explain why in the workspace. Preserve backend intake and provenance for controlled evidence workflows.
 
-The v1.0 scope is frozen around Domain Investigation, basic privacy-aware Person and Organization investigation, essential dashboard and workflow design, shared professional A4 PDF reports, and release verification. The target is December 14 and the final deadline is December 17. The [release schedule](NEXT_STEPS.md#december-v10-release-schedule) records dependencies and contingency. Person evidence is limited to public professional information, publications, and affiliations. Organization evidence prioritizes official records and publications. Public publication requires owner approval.
+See the [release history](../CHANGELOG.md) for the shipped scope. Person evidence is limited to public professional information, publications and affiliations. Organization evidence prioritizes official records and publications.

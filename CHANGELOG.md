@@ -1,8 +1,8 @@
 # Release history
 
-## 1.0 candidate | Unreleased
+## 1.0.0
 
-The local Investigation Desk adds case management, a connected evidence canvas, source review, attachments, graph and timeline views, fictional training data, printable reports and JSON and Markdown export. The Python launcher packages local setup, automatic migration and SQLite recovery. Existing domain investigations remain accessible. Public release awaits review.
+The local Investigation Desk adds case management, a connected evidence canvas, source review, attachments, graph and timeline views, fictional training data, printable reports and JSON and Markdown export. The Python launcher packages local setup, automatic migration and SQLite recovery. Existing domain investigations remain accessible. Linux supports immediate restart after closing a connection.
 
 ### Final review adjustments
 

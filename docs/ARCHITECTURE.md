@@ -27,10 +27,11 @@ The fixture route is off by default. The default evidence limit is 262,144 bytes
 
 ## Offline API walkthrough
 
-Start the server as described in the README with fixture ingestion enabled. From PowerShell:
+After [installation](INSTALLATION.md), run a disposable local test instance with fixture ingestion enabled. With the server running, paste its printed base address at the PowerShell prompt below.
 
 ```powershell
-$api = "http://127.0.0.1:8000/api/v1/investigations"
+$base = Read-Host "Local launcher address"
+$api = $base.TrimEnd("/") + "/api/v1/investigations"
 $investigation = Invoke-RestMethod "$api/" -Method Post -ContentType application/json -Body '{"domain":"example.test"}'
 $case = "$api/$($investigation.id)"
 Invoke-RestMethod "$case/scope-confirmation" -Method Post -ContentType application/json -Body '{"include_subdomains":true,"operator_label":"Local developer","authorization_reference":"Bundled synthetic fixtures"}'
@@ -249,7 +250,7 @@ An immutable source excerpt is created after the scoped evidence digest check. S
 
 Revision e26000100027 adds an empty annotations array to existing desks. Up to 250 typed canvas text boxes per case use world coordinates. Each belongs to the graph, main desk or a valid parent ID. Text is rendered as plain content with constrained presentation fields and saved through the optimistic board transaction. Annotations are separate from evidence, findings and report sections. The Sakura exercise uses an independent demo ID to preserve existing edits.
 
-## Sakura demonstration candidate
+## Sakura demonstration
 
 POST /cases/demo and the compatibility route POST /cases/training open the same local case, sakura-demonstration. Existing demo records are separate and retained. Case evidence and POC images use the standard transaction, file digests, scope and revision checks. The standalone HTML download serializes the displayed article, embeds same-origin PNG and JPEG resources, and sets a restrictive content security policy. This report does not replace the database backup.
 

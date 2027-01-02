@@ -589,7 +589,7 @@ The next proposed milestone is design review for one permitted passive source ad
 
 The local installation was still at `429668071534`. SQLite raised `no such table: investigations` when the workspace requested its list. Created and verified a SQLite backup, then applied the three pending migrations through `d2a10f130013`. Compared every original row with the backup and verified that the two connectors, two sources, six collection runs, and two intelligence items were unchanged.
 
-Verified the successful empty state in Chrome at port 8000 before loading the synthetic demonstration. Repeated the seed command and checked that it reused the same investigation. Verified the labelled workspace, original evidence links, and JSON report against the migrated local database. The production frontend build passed and 161 backend tests passed with two existing deprecation warnings.
+Verified the successful empty state in Chrome before loading the synthetic demonstration. Repeated the seed command and checked that it reused the same investigation. Verified the labelled workspace, original evidence links, and JSON report against the migrated local database. The production frontend build passed and 161 backend tests passed with two existing deprecation warnings.
 
 ### Obsidian ornament refinement
 
@@ -731,7 +731,7 @@ Committed the exact-version assessment milestone as `cd8dbda`. The next mileston
 
 All 228 backend tests passed with two existing Starlette warnings. The production build passed. Chrome rendered a synthetic saved assessment and both evidence links in the readable report. The local SQLite database was backed up and upgraded to `e23000100024`. Existing investigation, evidence, inventory, and advisory records matched the backup, SQLite integrity and foreign-key checks passed, and both existing reports loaded. Version ranges and automated reassessment remain future work.
 
-The offline workspace on port 8001 was still running the earlier backend against revision `e22000100023` while serving newly built frontend assets. Chrome recorded a 404 for the correct assessment-save POST, which was absent from that process's OpenAPI schema. The demo database was copied before restarting, then migrated to `e23000100024` and reopened with its investigation and inventory intact. Chrome verified the first save returned 201, a duplicate returned 200 with one saved record, and that record survived a refresh and appeared in both reports with working evidence links. The operator independently confirmed all of these checks in the offline workspace.
+The offline workspace was still running the earlier backend against revision `e22000100023` while serving newly built frontend assets. Chrome recorded a 404 for the correct assessment-save POST, which was absent from that process's OpenAPI schema. The demo database was copied before restarting, then migrated to `e23000100024` and reopened with its investigation and inventory intact. Chrome verified the first save returned 201, a duplicate returned 200 with one saved record, and that record survived a refresh and appeared in both reports with working evidence links. The operator independently confirmed all of these checks in the offline workspace.
 
 ### Domain Registration History
 

@@ -1,8 +1,8 @@
 # Bayyinah — Next Steps
 
-## v1.0 publication checklist
+## Published release
 
-The owner approved the application design and Sakura demonstration. Browser history verification is complete. No further features or redesign are planned for v1.0. Keep the clean source export separate from private history. Await explicit commit and publication authorization. Run the Windows and Linux workflows before announcing the release.
+Bayyinah v1.0.0 is available. See [installation](INSTALLATION.md) and [release checks](RELEASE_CHECKS.md). The domain milestones below document earlier planning. The local Investigation Desk is the released workflow.
 
 ## Completed Milestones
 
@@ -202,15 +202,9 @@ Testing result: 180 backend tests passed with two existing deprecation warnings.
 
 ---
 
-## Current Milestone
+## Earlier domain planning
 
-Release execution now follows the [December v1.0 schedule](#december-v10-release-schedule) and the approved ten-section roadmap below. Earlier milestone notes are historical.
-
-Last completed milestone: 1.8 ? Draft Investigation Cleanup
-
-Next proposed milestone: 2.1 — Public Domain Registration Evidence. Select and approve one registry integration before implementation.
-
-## Upcoming Milestones
+### Proposed milestones at the time
 
 The workspace now has working Domain and Reports navigation. Organization research is a proposed separate investigation type for official profiles, filings, announcements, and sourced coverage. Review the scope for any Person workflow separately. A shared evidence model should preserve source attribution without mixing observations about domains, organizations, and individuals.
 
@@ -333,32 +327,9 @@ The approved [Cert Spotter CT Search API](https://sslmate.com/help/reference/ct_
 
 Show issuer, names, and validity dates as public issuance records. Current deployment, trust, revocation, and comprehensive historical coverage remain unverified. Keep the existing PEM form as supplemental evidence. Verify the primary button without a file upload through a mocked provider response, including matching records, unrelated names, empty results, failures, and rate limiting. Confirm that workspace, evidence, and both reports agree. No additional milestone is required.
 
-## December v1.0 release schedule
+## Deferred work
 
-Person and Organization research now show an unavailable state pending approval of automated sources. OpenAlex and the Research Organization Registry are candidates for a bounded scholarly workflow. The final release checks still include clean setup, manual print review, publication hygiene and owner approval.
-
-**Subdomain availability issue resolved.** The main investigation excludes subdomains. The status endpoint now explains that restriction instead of offering a lookup. The start endpoint was verified to reject the request before contacting the provider. The permitted collection path passes with controlled records.
-
-Target December 14, 2026. Final deadline December 17, 2026. December 14 is a release-candidate target if the remaining core sections pass promptly. December 17 is the realistic public-release window given the new modules, design work, and verification.
-
-| Date | Delivery and acceptance |
-|---|---|
-| Dec 10 | Close Subdomain Intelligence, implement HTTP header intake and reporting, and run regression and browser checks. |
-| Dec 11 | Review Shodan access for Passive Network Intelligence and finish software inventory identity and evidence views. |
-| Dec 12 | Finish scoped vulnerability applicability, historical selection, and the Domain investigation workflow and report integration. Review each section against its acceptance criteria. |
-| Dec 13 | Implement basic Person and Organization workflows with attributed public professional or official organizational records, using controlled fixtures where live sources lack approval. |
-| Dec 14 | Exercise core workflows end to end, improve dashboard and navigation, and assess release-candidate readiness. |
-| Dec 15 | Finish shared A4 PDF reporting and essential responsive and accessible workflow fixes. |
-| Dec 16 | Verify fresh setup, security and configuration defaults, synthetic data isolation, screenshots, license, README, and release notes. |
-| Dec 17 | Fix release blockers, rerun the affected checks, and request approval for the public push. |
-
-**Completed.** Registration, DNS, certificates, and passive subdomain records. HTTP security headers are implemented in the working tree and await closeout.
-
-**Required.** Finish the Domain review-to-report workflow with existing evidence, software applicability and history. Ship basic Person and Organization research limited to attributed professional and official public records respectively. Finish the branded PDF and verify the portfolio release on a clean setup. Track unfinished work here in one release queue. Review significant architecture and provider decisions and obtain commit and push approval under the existing rules. See [project handoff](PROJECT_RULES_AND_HANDOFF.md).
-
-**Approval gates.** New live data sources, significant architecture changes, dependencies, local commits, and the public push require approval. Verified fixture or supplied-evidence workflows can proceed within approved scope. An unavailable or unapproved source must remain clearly identified.
-
-**Deferred.** Live Shodan, optional sources and imports, broader registration coverage, background monitoring, and cosmetic improvements beyond the release usability baseline. If delivery slips, trim optional breadth and visual polish before reducing security, evidence integrity, or verification.
+Live Shodan access, optional providers, broader registration coverage and background monitoring remain outside v1.0.0.
 
 ## Development Rules
 
@@ -370,24 +341,6 @@ Target December 14, 2026. Final deadline December 17, 2026. December 14 is a rel
 6. Respect authorized access boundaries.
 7. Obtain approval before committing.
 
-## UI refinement review
+## Reporting
 
-Review the local preview and screenshots before committing. Restart older servers with the updated backend before using permanent Desk deletion. Gold branding is now in the review candidate.
-
-Review the updated dashboard motion and antique-gold Domain Research pattern on the local preview before approving any commit.
-
-## Public release gate
-
-Review the final local candidate and screenshots. Review earlier personal path metadata and author information before sharing repository history. The index predates the verified working copy. Review the complete file selection before authorizing a commit. Review the new gold arch and silver calligraphy in the updated screenshots. Run hosted CI when authorized. No publication is approved.
-
-## Final publication review
-
-Only the reviewed release files should be considered for publication. The older staged snapshot contains a local path and obsolete assets. Keep the current development repository private. A separate verified source snapshot with new public history and a reviewed author identity is the preferred option subject to approval. Artwork permissions were confirmed by the owner on 31 December 2026. Hosted Windows and Linux checks are pending.
-
-## Investigation usability and reporting / 2027-01-01
-
-Owner review pending for Desk, Graph and reporting. PDF export uses the browser Save as PDF destination. A direct binary download would require a PDF renderer or browser automation in the application. Keep fictional review files out of distribution. Refresh the separate release candidate only after approval.
-
-## Camera, text and Sakura Room
-
-Review the Sakura Room training case and camera transitions. Review the clean Sakura candidate separately from prior archives. Keep all distribution and Git operations pending owner approval.
+Use Print / Save PDF for a PDF copy. The direct report download produces self-contained HTML.

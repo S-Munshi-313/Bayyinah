@@ -2,7 +2,7 @@
 
 For an authorized public website, set `HTTP_HEADERS_AUTHORIZED_HOST` to the exact investigation domain and restart the local backend. **Assess HTTP headers** checks the HTTPS homepage, validates its certificate, and stops at the first response. It accepts only public unicast addresses and retains an allowlisted extract. A complete HTTPS success earns a Bayyinah coverage grade based on presence alone. Six headers earn A, five B, four C, three D, two E, and zero or one F. Redirects, incomplete extracts, and HTTP responses remain ungraded.
 
-Run the fictional site with `.\.venv\Scripts\python.exe .\docs\fixtures\serve-http-headers-demo.py`. Start the development backend with `HTTP_HEADERS_FIXTURE_PORT=8095` in its environment.
+Run the fictional site with `.\.venv\Scripts\python.exe .\docs\fixtures\serve-http-headers-demo.py`. For this isolated test, set `HTTP_HEADERS_FIXTURE_PORT` to the loopback port specified in [the fixture script](fixtures/serve-http-headers-demo.py) before starting the test backend.
 
 1. Create and confirm an investigation for `headers-demo.test`. Open **HTTP security headers** and click **Assess HTTP headers**.
 2. Check that three headers are observed and three are absent. Review the explanations and suggested improvements. The fixture uses HTTP, so absence of HSTS on this response does not establish the HTTPS site's HSTS policy.

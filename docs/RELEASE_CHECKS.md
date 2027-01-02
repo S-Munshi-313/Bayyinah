@@ -1,4 +1,4 @@
-# Investigation Desk v1.0 | Local release candidate
+# Investigation Desk v1.0
 
 ## Browser history regression
 
@@ -12,13 +12,13 @@ Use a disposable Chrome profile and the Sakura demonstration.
 
 These checks passed on Windows in Chrome. The nested camera values matched on return, including after reload.
 
-## Sakura demonstration candidate
+## Sakura demonstration
 
-The current Windows run passed 280 backend tests with one Starlette deprecation warning. The packaged frontend was rebuilt. The demonstration uses the published Sakura exercise and secondary write-up with three Bayyinah illustrations. Verify the six populated submaps and compare the self-contained HTML report with Print / Save PDF. Linux verification is still pending.
+The current Windows run passed 280 backend tests with one Starlette deprecation warning. The packaged frontend was rebuilt. The demonstration uses the published Sakura exercise and secondary write-up with three Bayyinah illustrations. Verify the six populated submaps and compare the self-contained HTML report with Print / Save PDF. The [release workflow](https://github.com/S-Munshi-313/Bayyinah/actions/runs/53188965831) passed 280 tests and the frontend build on each of Windows and Ubuntu. Ubuntu also checked the documented installation and opened Sakura in headless Chrome.
 
 ## Earlier nested Desk checks
 
-The new review supersedes earlier feature counts below. The production build and 279 backend tests passed on Windows. Browser checks used fictional records only. A migration from e24000100025 preserved the prior test cards, links and files. A restored backup matched the live fictional records, including attachments and revision history. Chrome printed eight A4 pages. The Linux workflow has not been run here.
+The new review supersedes earlier feature counts below. The production build and 279 backend tests passed on Windows. Browser checks used fictional records only. A migration from e24000100025 preserved the prior test cards, links and files. A restored backup matched the live fictional records, including attachments and revision history. Chrome printed eight A4 pages.
 
 ## Reproduce the checks
 
@@ -28,7 +28,7 @@ The new review supersedes earlier feature counts below. The production build and
 4. Stop and restart with the same directory. Restore a trusted backup into an unused directory and compare the saved case. Check that an existing database cannot be overwritten.
 5. For frontend development use the locked dependencies and [build instructions](../CONTRIBUTING.md). Check a clean rebuild against the packaged assets. Review the diff for secrets and personal data before publication.
 
-## Observed results
+## Earlier Windows test results
 
 Windows, Python 3.12 and Chrome. Installation in a new environment and pip check succeeded. All 277 tests passed, including launcher startup and restart, recovery, scoped evidence, duplicate cases, deletion guards, integrity checks, malformed data and the 100-card, 150-link persistence test. One Starlette TestClient warning remains about the eventual transition from httpx to httpx2. The deprecated HTTP 422 alias was replaced without changing the status code.
 
@@ -38,7 +38,7 @@ Browser checks covered the fictional case, editing, search, undo and redo, reloa
 
 ## Boundaries
 
-Synthetic data and local services only. No live provider verification, independent penetration test, complete accessibility audit or hosted CI run. Review [security assumptions](../SECURITY.md). The source archive is independent of private development history. Publication requires owner approval. The Verify workflow covers Windows and Ubuntu with Python 3.12 and Node 22. It runs on pushes, pull requests or manual dispatch.
+Synthetic data and local services only. No live provider verification, independent penetration test, or complete accessibility audit. Review [security assumptions](../SECURITY.md). The source archive is independent of private development history. The Verify workflow covers Windows and Ubuntu with Python 3.12 and Node 22. It runs on pushes, pull requests or manual dispatch.
 
 ## Full-emblem release check
 

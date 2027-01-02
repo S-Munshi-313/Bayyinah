@@ -50,6 +50,6 @@ The camera frames a selected card inside the resized canvas. Desk travel uses a 
 
 Design references include [React Bits Tilted Card](https://reactbits.dev/components/tilted-card) and [Fade Content](https://reactbits.dev/animations/fade-content), and the MotionSites [Vineyard Ops](https://motionsites.ai/design/vineyard-ops) and [Obsidian](https://motionsites.ai/design/obsidian) collections. The implementation is original. No third-party components, prompts or templates are bundled. See the [React Bits terms](https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md) and [MotionSites terms](https://motionsites.ai/terms).
 
-## Sakura demonstration candidate
+## Sakura demonstration
 
 Display Sakura as the only example. Keep recent investigations in the banner for returning users. Separate file references, source comparisons, illustrative diagrams and investigator judgments in the case and report.

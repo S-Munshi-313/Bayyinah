@@ -1,12 +1,12 @@
 # DNS Intelligence browser verification
 
-After building the frontend, run this from the repository root:
+After following [Installation](INSTALLATION.md) and stopping the normal launcher, run this from the repository root:
 
 ```powershell
 .\.venv\Scripts\python.exe .\docs\fixtures\run-dns-demo.py
 ```
 
-If the old demo is still running on port 8002, use `--port 8003` to open the updated demo alongside it. The launcher prints the case links. Each case is already scope-confirmed.
+After installing Bayyinah, keep the local demo launcher running and open the case addresses it prints on the same computer. Each fictional case is already scope-confirmed.
 
 | Fictional case | Record types to select | Expected result |
 |---|---|---|

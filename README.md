@@ -10,14 +10,14 @@ A local investigation desk for organizing source material, following conflicting
 
 ## Try the fictional case
 
-Follow the [Windows and Linux setup guide](docs/INSTALLATION.md) to create a Python 3.12 virtual environment. The production interface ships with the application. Once you have a local checkout and have activated the environment, run these commands in the project root. No Node.js installation is required for normal use.
+Bayyinah runs on your computer. Follow the [Windows or Linux installation instructions](docs/INSTALLATION.md) to install and start it with Python 3.12. The frontend is included. If your virtual environment is already active, run these commands from the project root.
 
 ```sh
 python -m pip install -r requirements.txt
 python bayyinah.py
 ```
 
-1. Open [the dashboard](http://127.0.0.1:8001/) and choose **Open demonstration**.
+1. With Bayyinah installed and running locally, use the browser window the launcher opens. If it does not open, paste the address printed in the terminal (default `http://127.0.0.1:8001/`) into your address bar on the same computer. Choose **Open demonstration**.
 2. Follow **Sakura — Demonstration Investigation** from Initial image to Conclusions. Click to focus, double-click to enter a desk and use the breadcrumb or browser Back to return. Forward reopens the submap and refresh keeps your place.
 3. Open Graph to follow evidence across desks. Timeline separates a date in the room from a later publication.
 4. Choose Report, then Download report for offline HTML with embedded exhibits or Print / Save PDF for a paginated copy.
@@ -74,7 +74,7 @@ python bayyinah.py --data-dir recovered
 
 [Installation](docs/INSTALLATION.md) | [User guide](docs/USER_GUIDE.md) | [Architecture](docs/ARCHITECTURE.md) | [Troubleshooting](docs/TROUBLESHOOTING.md) | [Security](SECURITY.md)
 
-The local release candidate has been tested on Windows with Python 3.12 and Chrome. See [verification scope and limitations](docs/RELEASE_CHECKS.md). Hosted CI, broader accessibility testing and owner approval remain pending. OCR, extensions, cloud collaboration and AI remain deferred. See [release notes](CHANGELOG.md) and [contributing](CONTRIBUTING.md).
+Version 1.0.0 passed Windows and Ubuntu CI with Python 3.12. See [verification scope and limitations](docs/RELEASE_CHECKS.md). OCR, extensions, cloud collaboration and AI remain deferred. See [release notes](CHANGELOG.md) and [contributing](CONTRIBUTING.md).
 
 ## Artwork and credits
 
